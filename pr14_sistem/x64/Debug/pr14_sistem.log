@@ -1,0 +1,3 @@
+﻿  pr14_sistem.cpp
+D:\СИСТЕМНОЕ\pr14_sistem\pr14_sistem\pr14_sistem.cpp(119,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr14_sistem.vcxproj -> D:\СИСТЕМНОЕ\pr14_sistem\x64\Debug\pr14_sistem.exe
